@@ -16,8 +16,8 @@
    "bytes": 110367840,
    "files": [
     {
-     "title": "0",
-     "author": "",
+     "title": "مقتطف عربي غير مصنّف رقم 2179",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -25,11 +25,12 @@
      "bytes": 1394666,
      "section": "علوم القرآن",
      "collection": "الدفعة العربية الإضافية",
-     "path": "_/0-32782.txt"
+     "path": "_/0-32782.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "001إشارات من القرآن",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -37,7 +38,8 @@
      "bytes": 3865,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/001isharat-mn-alqran-34510.txt"
+     "path": "_/001isharat-mn-alqran-34510.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "007712_ترجيح_اساليب_القرآن_على_اساليب_اليونان",
@@ -52,8 +54,8 @@
      "path": "_/007712-trjyh-asalyb-alqran-ala-asalyb-alywnan-21546.txt"
     },
     {
-     "title": "01 76576",
-     "author": null,
+     "title": "مقتطف عربي غير مصنّف رقم 2180",
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -61,11 +63,12 @@
      "bytes": 1342399,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/01-76576-34534.txt"
+     "path": "_/01-76576-34534.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "01 اعراب القرآن",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -73,11 +76,12 @@
      "bytes": 1018991,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/01-aarab-alqran-34358.txt"
+     "path": "_/01-aarab-alqran-34358.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "01 مجاز القران",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -85,11 +89,12 @@
      "bytes": 968199,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/01-mjaz-alqran-34217.txt"
+     "path": "_/01-mjaz-alqran-34217.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "01 تفسير الإمام أبي عبيد القاسم بن سلام",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -97,11 +102,12 @@
      "bytes": 1419843,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/01-tfsyr-alimam-aby-abyd-alqasm-bn-slam-34401.txt"
+     "path": "_/01-tfsyr-alimam-aby-abyd-alqasm-bn-slam-34401.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "02 مجاز القران",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -109,11 +115,12 @@
      "bytes": 790261,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/02-mjaz-alqran-35511.txt"
+     "path": "_/02-mjaz-alqran-35511.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "02 صحيح تفسير ابن كثير",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -121,7 +128,8 @@
      "bytes": 2115828,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/02-shyh-tfsyr-abn-kthyr-35635.txt"
+     "path": "_/02-shyh-tfsyr-abn-kthyr-35635.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "021520_الحسد_اسبابه_علاجه_الوقاية_منه_خطاب_الى_الحاسد_خطاب_الى_المحسود",
@@ -148,7 +156,7 @@
      "path": "_/023403-altb-alqrana-byn-aldwa-w-alghdha-21547.txt"
     },
     {
-     "title": "023492 - القرآن و الطب",
+     "title": "القرآن و الطب",
      "author": "سليمان، احمد محمود",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-023492",
@@ -160,7 +168,7 @@
      "path": "_/023492-alqran-w-altb-21548.txt"
     },
     {
-     "title": "023818 - دراسات فى القران الكريم",
+     "title": "دراسات فى القران الكريم",
      "author": "الحفناوي، محمد إبراهيم",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-023818",
@@ -184,7 +192,7 @@
      "path": "_/023957-alflsfa-alqranya-ktab-an-mbahth-alflsfa-alrwhya-w-ala-21550.txt"
     },
     {
-     "title": "023997 - درة الناصحين",
+     "title": "درة الناصحين",
      "author": "الخوبوي، عثمان بن حسن",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-023997",
@@ -196,7 +204,7 @@
      "path": "_/023997-dra-alnashyn-21608.txt"
     },
     {
-     "title": "024021 - من علوم القران",
+     "title": "من علوم القران",
      "author": "مرعي، علي أحمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-024021",
@@ -208,7 +216,7 @@
      "path": "_/024021-mn-alwm-alqran-21551.txt"
     },
     {
-     "title": "024127 - من الدراسات القرانية",
+     "title": "من الدراسات القرانية",
      "author": "مكرم، عبد العال سالم",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-024127",
@@ -220,7 +228,7 @@
      "path": "_/024127-mn-aldrasat-alqranya-21530.txt"
     },
     {
-     "title": "028079 - الاسلام - ماضيه وحاضره",
+     "title": "الاسلام - ماضيه وحاضره",
      "author": "عبد الباقي سرور",
      "year": "1343",
      "source": "https://archive.org/details/AAlexandrina-028079",
@@ -256,7 +264,7 @@
      "path": "_/028140-thlath-rsal-fa-aajaz-alqran-fa-aldrasat-alqranya-waln-21515.txt"
     },
     {
-     "title": "028760 - نظرات فى قصص القرآن",
+     "title": "نظرات فى قصص القرآن",
      "author": "قطب، محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-028760",
@@ -268,7 +276,7 @@
      "path": "_/028760-nzrat-fa-qss-alqran-21516.txt"
     },
     {
-     "title": "028813 - اسباب النزول",
+     "title": "اسباب النزول",
      "author": "ابن سلامة، هبة الله",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-028813",
@@ -280,7 +288,7 @@
      "path": "_/028813-asbab-alnzwl-10739.txt"
     },
     {
-     "title": "028813 - اسباب النزول",
+     "title": "اسباب النزول",
      "author": "ابن سلامة، هبة الله",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-028813",
@@ -292,7 +300,7 @@
      "path": "_/028813-asbab-alnzwl-13947.txt"
     },
     {
-     "title": "028830 - قصص القرآن",
+     "title": "قصص القرآن",
      "author": "خطاب، احمد محمود",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-028830",
@@ -304,7 +312,7 @@
      "path": "_/028830-qss-alqran-21553.txt"
     },
     {
-     "title": "028880 - اسباب النزول",
+     "title": "اسباب النزول",
      "author": "ابن سلامة، هبة الله",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-028880",
@@ -316,7 +324,7 @@
      "path": "_/028880-asbab-alnzwl-10740.txt"
     },
     {
-     "title": "028880 - اسباب النزول",
+     "title": "اسباب النزول",
      "author": "ابن سلامة، هبة الله",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-028880",
@@ -352,7 +360,7 @@
      "path": "_/029626-wha-alayat-alawla-fa-tnzyl-alqran-21554.txt"
     },
     {
-     "title": "029687 - التبيان فى اقسام القران",
+     "title": "التبيان فى اقسام القران",
      "author": "ابن قيم الجوزية، محمد بن أبي بكر",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-029687",
@@ -376,7 +384,7 @@
      "path": "_/029702-aajaz-alqran-walblagha-alnbwya-21556.txt"
     },
     {
-     "title": "029712 - دراسات فى القران الكريم",
+     "title": "دراسات فى القران الكريم",
      "author": "الحفناوي، محمد إبراهيم",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-029712",
@@ -401,7 +409,7 @@
     },
     {
      "title": "03 صحيح تفسير ابن كثير",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -409,11 +417,12 @@
      "bytes": 2810194,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/03-shyh-tfsyr-abn-kthyr-37012.txt"
+     "path": "_/03-shyh-tfsyr-abn-kthyr-37012.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "04 صحيح تفسير ابن كثير",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -421,10 +430,11 @@
      "bytes": 2879929,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/04-shyh-tfsyr-abn-kthyr-38300.txt"
+     "path": "_/04-shyh-tfsyr-abn-kthyr-38300.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
-     "title": "044271 - كتاب التسهيل لعلوم التنزيل",
+     "title": "كتاب التسهيل لعلوم التنزيل",
      "author": "ابن جزي الكلبي، محمد بن أحمد",
      "year": "1355",
      "source": "https://archive.org/details/AAlexandrina-044271",
@@ -436,8 +446,8 @@
      "path": "_/044271-ktab-altshyl-lalwm-altnzyl-21609.txt"
     },
     {
-     "title": "05",
-     "author": null,
+     "title": "مقتطف عربي غير مصنّف رقم 2181",
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -445,11 +455,12 @@
      "bytes": 5878,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/05-39607.txt"
+     "path": "_/05-39607.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "05 Ahqrgs",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -457,11 +468,12 @@
      "bytes": 1311167,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/05-ahqrgs-39528.txt"
+     "path": "_/05-ahqrgs-39528.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "05 صحيح تفسير ابن كثير",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -469,7 +481,8 @@
      "bytes": 2743232,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/05-shyh-tfsyr-abn-kthyr-39606.txt"
+     "path": "_/05-shyh-tfsyr-abn-kthyr-39606.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "051324_مغنم_الصبيان_فى_تجويد_الفرقان",
@@ -496,8 +509,8 @@
      "path": "_/052094-hdha-ktab-alasrar-alrbanya-fa-alnbat-walmaadn-walkhwa-21558.txt"
     },
     {
-     "title": "0538 000 030 010",
-     "author": null,
+     "title": "مقتطف عربي غير مصنّف رقم 2182",
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -505,7 +518,8 @@
      "bytes": 223516,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/0538-000-030-010-38288.txt"
+     "path": "_/0538-000-030-010-38288.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "054795_التحرير_والتنوير_المقدمات_وتفسير_سورة_الفاتحة_وجزء_عم",
@@ -533,7 +547,7 @@
     },
     {
      "title": "06 صحيح تفسير ابن كثير",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -541,7 +555,8 @@
      "bytes": 2960219,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/06-shyh-tfsyr-abn-kthyr-39608.txt"
+     "path": "_/06-shyh-tfsyr-abn-kthyr-39608.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "064306_عنوان_البيان_فى_علوم_التبيان",
@@ -580,7 +595,7 @@
      "path": "_/074448-ktab-qss-alanbya-almsma-balaras-21560.txt"
     },
     {
-     "title": "079841 - معجزة القرآن",
+     "title": "معجزة القرآن",
      "author": "الشعراوى، محمد متولى",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-079841",
@@ -592,7 +607,7 @@
      "path": "_/079841-majza-alqran-21612.txt"
     },
     {
-     "title": "085388 - سنريهم اياتنا",
+     "title": "سنريهم اياتنا",
      "author": "إبراهيم، أحمد شوقي",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-085388",
@@ -604,7 +619,7 @@
      "path": "_/085388-snryhm-ayatna-21613.txt"
     },
     {
-     "title": "085648 - احكام القران",
+     "title": "احكام القران",
      "author": "الجصاص، أحمد بن علي",
      "year": "1347",
      "source": "https://archive.org/details/AAlexandrina-085648",
@@ -616,7 +631,7 @@
      "path": "_/085648-ahkam-alqran-21561.txt"
     },
     {
-     "title": "085651 - احكام القران",
+     "title": "احكام القران",
      "author": "الجصاص، أحمد بن علي",
      "year": "1347",
      "source": "https://archive.org/details/AAlexandrina-085651",
@@ -640,7 +655,7 @@
      "path": "_/091140-qsa-alshr-w-alshra-fa-alqran-alkrym-21563.txt"
     },
     {
-     "title": "092295 - القران - كلام الله حقيقة",
+     "title": "القران - كلام الله حقيقة",
      "author": "عميرة، عبد الرحمن",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-092295",
@@ -652,7 +667,7 @@
      "path": "_/092295-alqran-klam-allh-hqyqa-21531.txt"
     },
     {
-     "title": "092462 - قاعدة الشورى فى مجمتع معاصر",
+     "title": "قاعدة الشورى فى مجمتع معاصر",
      "author": "ابو شنب، احمد عبد الكريم",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-092462",
@@ -688,7 +703,7 @@
      "path": "_/095025-alshwra-wathrha-fa-aldymqratya-drasa-mqarna-21518.txt"
     },
     {
-     "title": "096364 - الاسلام - ماضيه وحاضره",
+     "title": "الاسلام - ماضيه وحاضره",
      "author": "عبد الباقي سرور",
      "year": "1343",
      "source": "https://archive.org/details/AAlexandrina-096364",
@@ -700,7 +715,7 @@
      "path": "_/096364-alaslam-madyh-whadrh-21565.txt"
     },
     {
-     "title": "097566 - منهج تربوى فريد فى القران",
+     "title": "منهج تربوى فريد فى القران",
      "author": "البوطي، محمد سعيد رمضان",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-097566",
@@ -724,7 +739,7 @@
      "path": "_/098580-sbyl-allh-ayat-alrhmn-fa-jhad-alafghan-21567.txt"
     },
     {
-     "title": "098970 - قصص النبيين للاطفال",
+     "title": "قصص النبيين للاطفال",
      "author": "الندوي، أبو الحسن علي الحسني",
      "year": "1372",
      "source": "https://archive.org/details/AAlexandrina-098970",
@@ -736,7 +751,7 @@
      "path": "_/098970-qss-alnbyyn-llatfal-21568.txt"
     },
     {
-     "title": "1",
+     "title": "مقتطف عربي غير مصنّف رقم 2183",
      "author": "اک",
      "year": "",
      "source": "",
@@ -760,7 +775,7 @@
      "path": "_/103515-ktab-thfa-alaryb-bma-fa-alqran-mn-alghryb-21544.txt"
     },
     {
-     "title": "107585 - بين الدين و العلم",
+     "title": "بين الدين و العلم",
      "author": "نوفل، عبد الرزاق",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-107585",
@@ -772,7 +787,7 @@
      "path": "_/107585-byn-aldyn-w-alalm-21569.txt"
     },
     {
-     "title": "109835 - مصر فى القران والسنة",
+     "title": "مصر فى القران والسنة",
      "author": "الشناوى، عبد العزيز",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-109835",
@@ -784,7 +799,7 @@
      "path": "_/109835-msr-fa-alqran-walsna-21570.txt"
     },
     {
-     "title": "117221 - كتاب التسهيل لعلوم التنزيل",
+     "title": "كتاب التسهيل لعلوم التنزيل",
      "author": "ابن جزي الكلبي، محمد بن أحمد",
      "year": "1355",
      "source": "https://archive.org/details/AAlexandrina-117221",
@@ -796,7 +811,7 @@
      "path": "_/117221-ktab-altshyl-lalwm-altnzyl-21614.txt"
     },
     {
-     "title": "118681 - احكام القران",
+     "title": "احكام القران",
      "author": "الجصاص، أحمد بن علي",
      "year": "1335",
      "source": "https://archive.org/details/AAlexandrina-118681",
@@ -820,7 +835,7 @@
      "path": "_/120590-nhaya-alayjaz-fa-draya-alaajaz-fa-alwm-alblagha-wbyan-21572.txt"
     },
     {
-     "title": "121685 - كتاب التسهيل لعلوم التنزيل",
+     "title": "كتاب التسهيل لعلوم التنزيل",
      "author": "ابن جزي الكلبي، محمد بن أحمد",
      "year": "1355",
      "source": "https://archive.org/details/AAlexandrina-121685",
@@ -832,7 +847,7 @@
      "path": "_/121685-ktab-altshyl-lalwm-altnzyl-21615.txt"
     },
     {
-     "title": "124018 - دراسات فى القران الكريم",
+     "title": "دراسات فى القران الكريم",
      "author": "الحفناوي، محمد إبراهيم",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-124018",
@@ -844,7 +859,7 @@
      "path": "_/124018-drasat-fa-alqran-alkrym-21573.txt"
     },
     {
-     "title": "124140 - نظرات فى قصص القرآن",
+     "title": "نظرات فى قصص القرآن",
      "author": "قطب، محمد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-124140",
@@ -868,7 +883,7 @@
      "path": "_/124187-fn-altjwyd-bhth-drwra-lkl-mslm-yryd-an-yarf-21545.txt"
     },
     {
-     "title": "127698 - كتاب احكام القران",
+     "title": "كتاب احكام القران",
      "author": "الجصاص، أحمد بن علي",
      "year": "1335",
      "source": "https://archive.org/details/AAlexandrina-127698",
@@ -904,7 +919,7 @@
      "path": "_/136185-aljz-alawl-althamn-mn-altfsyr-alkbyr-almsma-bal-lan-a-21616.txt"
     },
     {
-     "title": "139251 - كتاب احكام القرآن",
+     "title": "كتاب احكام القرآن",
      "author": "الجصاص، أحمد بن علي",
      "year": "1325",
      "source": "https://archive.org/details/AAlexandrina-139251",
@@ -940,7 +955,7 @@
      "path": "_/139647-alqran-alkrym-balrsm-alathmana-wbhamshh-tfsyr-alama-j-13949.txt"
     },
     {
-     "title": "141388 - كتاب اعجاز القرآن",
+     "title": "كتاب اعجاز القرآن",
      "author": "الباقلاني، محمد بن الطيب",
      "year": "1897",
      "source": "https://archive.org/details/AAlexandrina-141388",
@@ -964,7 +979,7 @@
      "path": "_/142475-albaqlana-waajaz-alqran-sqr-t-almaarf-21577.txt"
     },
     {
-     "title": "145499 - كتاب التسهيل لعلوم التنزيل",
+     "title": "كتاب التسهيل لعلوم التنزيل",
      "author": "ابن جزي الكلبي، محمد بن أحمد",
      "year": "1355",
      "source": "https://archive.org/details/AAlexandrina-145499",
@@ -988,7 +1003,7 @@
      "path": "_/147491-almhtsb-fa-tbyyn-wjwh-shwadh-alqraat-walaydah-anha-21640.txt"
     },
     {
-     "title": "147787 - كتاب الاتقان فى علوم القرآن",
+     "title": "كتاب الاتقان فى علوم القرآن",
      "author": "السيوطي، عبد الرحمن بن أبي بكر",
      "year": "1279",
      "source": "https://archive.org/details/AAlexandrina-147787",
@@ -1012,7 +1027,7 @@
      "path": "_/150632-almdhsh-fa-alwm-alqran-walhdyth-walgha-waywn-altarykh-21578.txt"
     },
     {
-     "title": "150659 - خزينة الاسرار جليلة الاذكار",
+     "title": "خزينة الاسرار جليلة الاذكار",
      "author": "ابن الجزري، محمد بن محمد",
      "year": "1327",
      "source": "https://archive.org/details/AAlexandrina-150659",
@@ -1036,7 +1051,7 @@
      "path": "_/150855-ktab-aqsam-alqran-almsma-baltbyan-21580.txt"
     },
     {
-     "title": "151521 - التصوير الفنى فى القرآن",
+     "title": "التصوير الفنى فى القرآن",
      "author": "قطب، سيد",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-151521",
@@ -1144,7 +1159,7 @@
      "path": "_/160783-trjyh-asalyb-alqran-ala-asalyb-alywnan-21584.txt"
     },
     {
-     "title": "162962 - كتاب احكام القرآن",
+     "title": "كتاب احكام القرآن",
      "author": "الجصاص، أحمد بن علي",
      "year": "1325",
      "source": "https://archive.org/details/AAlexandrina-162962",
@@ -1180,7 +1195,7 @@
      "path": "_/164224-trjyh-asalyb-alqran-ala-asalyb-alywnan-21586.txt"
     },
     {
-     "title": "166390 - الحياة الاخرى",
+     "title": "الحياة الاخرى",
      "author": "نوفل، عبد الرزاق",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-166390",
@@ -1192,7 +1207,7 @@
      "path": "_/166390-alhyaa-alakhra-21587.txt"
     },
     {
-     "title": "166950 - قصص النبيين للاطفال",
+     "title": "قصص النبيين للاطفال",
      "author": "الندوي، أبو الحسن علي الحسني",
      "year": "1372",
      "source": "https://archive.org/details/AAlexandrina-166950",
@@ -1204,7 +1219,7 @@
      "path": "_/166950-qss-alnbyyn-llatfal-21588.txt"
     },
     {
-     "title": "184958 - الانسان فى القرآن",
+     "title": "الانسان فى القرآن",
      "author": "العقاد، عباس محمود",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-184958",
@@ -1216,7 +1231,7 @@
      "path": "_/184958-alansan-fa-alqran-21589.txt"
     },
     {
-     "title": "187992 - كتاب الاتقان فى علوم القرآن",
+     "title": "كتاب الاتقان فى علوم القرآن",
      "author": "الباقلاني، محمد بن الطيب",
      "year": "1925",
      "source": "https://archive.org/details/AAlexandrina-187992",
@@ -1240,7 +1255,7 @@
      "path": "_/191595-ktab-altbyan-lbad-almbahth-almtalqa-balqran-ala-tryq-21643.txt"
     },
     {
-     "title": "191637 - اسباب النزول",
+     "title": "اسباب النزول",
      "author": "ابن سلامة، هبة الله",
      "year": "1897",
      "source": "https://archive.org/details/AAlexandrina-191637",
@@ -1252,7 +1267,7 @@
      "path": "_/191637-asbab-alnzwl-10743.txt"
     },
     {
-     "title": "191637 - اسباب النزول",
+     "title": "اسباب النزول",
      "author": "ابن سلامة، هبة الله",
      "year": "1897",
      "source": "https://archive.org/details/AAlexandrina-191637",
@@ -1276,7 +1291,7 @@
      "path": "_/191640-shrh-alsmnwda-ala-mtn-aldra-almtmma-llqrat-alashra-21644.txt"
     },
     {
-     "title": "191645 - الى القرآن الكريم",
+     "title": "الى القرآن الكريم",
      "author": "شلتوت، محمود",
      "year": "1900",
      "source": "https://archive.org/details/AAlexandrina-191645",
@@ -1372,8 +1387,8 @@
      "path": "_/224157-ktab-altbyan-lbad-almbahth-almtalqa-balqran-ala-tryq-21645.txt"
     },
     {
-     "title": "65577",
-     "author": null,
+     "title": "مقتطف عربي غير مصنّف رقم 2184",
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -1381,10 +1396,11 @@
      "bytes": 1399035,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "_/65577-39399.txt"
+     "path": "_/65577-39399.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
-     "title": "9 سے ر( ٭ھ یا",
+     "title": "مقتطف عربي غير مصنّف رقم 2185",
      "author": "المسى",
      "year": "",
      "source": "",
@@ -1404,7 +1420,7 @@
    "files": [
     {
      "title": "اعراب القران وبيانه",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -1412,7 +1428,8 @@
      "bytes": 1139594,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "a/aarab-alqran-wbyanh-39540.txt"
+     "path": "a/aarab-alqran-wbyanh-39540.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "عبد الله بن أحمد بن محمد المقدسي أبو محمد",
@@ -1812,7 +1829,7 @@
     },
     {
      "title": "أضواء البيان في إيضاح القرآن بالقرآن",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -1820,7 +1837,8 @@
      "bytes": 1131023,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "a/adwa-albyan-fy-iydah-alqran-balqran-38245.txt"
+     "path": "a/adwa-albyan-fy-iydah-alqran-balqran-38245.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "أحكام القرآن أحكام القرآن للجصاص",
@@ -1836,7 +1854,7 @@
     },
     {
      "title": "أحكام القرآن - أحمد بن علي الرازي الجصاص أبو بكر",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -1844,7 +1862,8 @@
      "bytes": 1355895,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "a/ahkam-alqran-ahmd-bn-aly-alrazy-aljsas-abw-bkr-38219.txt"
+     "path": "a/ahkam-alqran-ahmd-bn-aly-alrazy-aljsas-abw-bkr-38219.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "أحكام القرآن لابن العربي أحكام القرآن",
@@ -1872,7 +1891,7 @@
     },
     {
      "title": "أحكام القرآن للتهانوي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -1880,7 +1899,8 @@
      "bytes": 942955,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "a/ahkam-alqran-llthanwy-34367.txt"
+     "path": "a/ahkam-alqran-llthanwy-34367.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "أحمد بن عبد الله بن سليمان بن محمد بن سليمان المعري، التنوخي المتوفى هـ",
@@ -1956,7 +1976,7 @@
     },
     {
      "title": "الأحكام واللطائف من جامع القرطبي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -1964,7 +1984,8 @@
      "bytes": 2630839,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "a/al-ahkam-walltaf-mn-jama-alqrtby-34402.txt"
+     "path": "a/al-ahkam-walltaf-mn-jama-alqrtby-34402.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "العلامة أبي الفضل شهاب الدين السيد محمود الألوسي البغدادي",
@@ -2028,7 +2049,7 @@
     },
     {
      "title": "على طريق التفسير البياني - فاضل السامرائي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -2036,7 +2057,8 @@
      "bytes": 825714,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "a/ala-tryq-altfsyr-albyany-fadl-alsamray-34405.txt"
+     "path": "a/ala-tryq-altfsyr-albyany-fadl-alsamray-34405.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "ألفية العراقي",
@@ -2124,7 +2146,7 @@
     },
     {
      "title": "أنوار القرآن وأسرار الفرقان - ملا علي القاري",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -2132,7 +2154,8 @@
      "bytes": 1586640,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "a/anwar-alqran-wasrar-alfrqan-mla-aly-alqary-34354.txt"
+     "path": "a/anwar-alqran-wasrar-alfrqan-mla-aly-alqary-34354.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "ar tibah alnshr fi alkraat alashr",
@@ -2280,7 +2303,7 @@
     },
     {
      "title": "اتفاقية بشأن أحكام السلامة في صناعة البناء، لعام 1937",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2288,11 +2311,12 @@
      "bytes": 18989,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "a/atfaqya-bshan-ahkam-alslama-fy-snaaa-albna-laam-1937-01676.txt"
+     "path": "a/atfaqya-bshan-ahkam-alslama-fy-snaaa-albna-laam-1937-01676.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "آيات القرآن التشريعية",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2300,7 +2324,8 @@
      "bytes": 25241,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "a/ayat-alqran-altshryaya-01672.txt"
+     "path": "a/ayat-alqran-altshryaya-01672.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "AYNULAYAN",
@@ -2371,7 +2396,7 @@
     },
     {
      "title": "البيان القرآنى فى آيات قصة هود عليه السلام",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -2379,7 +2404,8 @@
      "bytes": 43029,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "b/al-byan-alqrana-fa-ayat-qsa-hwd-alyh-alslam-35570.txt"
+     "path": "b/al-byan-alqrana-fa-ayat-qsa-hwd-alyh-alslam-35570.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Beidhawii Commentarius in Coranum ex codd. Parisiensibus, Dresdensibus et Lipsiensibus",
@@ -2407,7 +2433,7 @@
     },
     {
      "title": "بحث حول تفسير الفخر الرازي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2415,7 +2441,8 @@
      "bytes": 50553,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "b/bhth-hwl-tfsyr-alfkhr-alrazy-01694.txt"
+     "path": "b/bhth-hwl-tfsyr-alfkhr-alrazy-01694.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "بيان القرآن، يعنى، اردو ترجمة القرآن مع حل لغات وحواشى تفسيرية",
@@ -2493,7 +2520,7 @@
    "files": [
     {
      "title": "الھدایة والعرفان في تفسیر القرآن بالقرآن الشيخ أبو زيد الدمنهوري",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1918",
      "source": "https://archive.org/details/1-1-120",
      "quality": 0.13,
@@ -2501,7 +2528,8 @@
      "bytes": 100273,
      "section": "علوم القرآن",
      "collection": "library-part1",
-     "path": "d/al-da-a-walarfan-fy-tfs-r-alqran-balqran-alshykh-abw-zyd-ald-21526.txt"
+     "path": "d/al-da-a-walarfan-fy-tfs-r-alqran-balqran-alshykh-abw-zyd-ald-21526.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "الدر المصون",
@@ -2524,7 +2552,7 @@
    "files": [
     {
      "title": "al Fātiḥah to al Anʻām 165",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1850",
      "source": "",
      "quality": null,
@@ -2532,7 +2560,8 @@
      "bytes": 73619,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "f/al-fatihah-to-al-an-am-165-08512.txt"
+     "path": "f/al-fatihah-to-al-an-am-165-08512.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "الفرق بين الحروف الخمسة الفرق بين الحروف الخمسة",
@@ -2680,7 +2709,7 @@
     },
     {
      "title": "فتح القدير للشوكاني - تفسير",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -2688,11 +2717,12 @@
      "bytes": 3571954,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "f/fth-alqdyr-llshwkany-tfsyr-34400.txt"
+     "path": "f/fth-alqdyr-llshwkany-tfsyr-34400.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "في ظلال القرآَن (1953) - سيد قطب",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2700,7 +2730,8 @@
      "bytes": 48421,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "f/fy-zlal-alqran-1953-syd-qtb-01708.txt"
+     "path": "f/fy-zlal-alqran-1953-syd-qtb-01708.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "فيما يحتاج إليه الصانع من أعمال الهندسة",
@@ -2970,7 +3001,7 @@
     },
     {
      "title": "حاوي المختصرات في العمل بربع المقنطرات",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -2978,7 +3009,8 @@
      "bytes": 502,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "h/hawy-almkhtsrat-fy-alaml-brba-almqntrat-01701.txt"
+     "path": "h/hawy-almkhtsrat-fy-alaml-brba-almqntrat-01701.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "هبة الله بن عبد الرحيم بن إبراهيم",
@@ -3150,7 +3182,7 @@
     },
     {
      "title": "Ḥikāyat aṣḥāb al kahf. حكاية اصحاب الكهف",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1600",
      "source": "",
      "quality": null,
@@ -3158,7 +3190,8 @@
      "bytes": 29417,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "h/hikayat-ashab-al-kahf-hkaya-ashab-alkhf-08474.txt"
+     "path": "h/hikayat-ashab-al-kahf-hkaya-ashab-alkhf-08474.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "حليفة القرآن",
@@ -3265,7 +3298,7 @@
     },
     {
      "title": "إحكام الآمدي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -3273,7 +3306,8 @@
      "bytes": 2703734,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "i/ihkam-alamdy-01674.txt"
+     "path": "i/ihkam-alamdy-01674.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "إملاء ما من به الرحمن",
@@ -3289,7 +3323,7 @@
     },
     {
      "title": "إرشاد_الحيران_إلى_توجيهات_القرآن",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -3297,7 +3331,8 @@
      "bytes": 1659438,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "i/irshad-alhyran-ila-twjyhat-alqran-36952.txt"
+     "path": "i/irshad-alhyran-ila-twjyhat-alqran-36952.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "إسماعيل بن عمر بن كثير الدمشقي أبو الفداء",
@@ -3325,7 +3360,7 @@
     },
     {
      "title": "إيضاح البيان للشنقيطي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -3333,7 +3368,8 @@
      "bytes": 1118442,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "i/iydah-albyan-llshnqyty-38301.txt"
+     "path": "i/iydah-albyan-llshnqyty-38301.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -3476,7 +3512,7 @@
     },
     {
      "title": "[al Juzʼ al ḥādī wa al ʻishrūn]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1674",
      "source": "",
      "quality": null,
@@ -3484,11 +3520,12 @@
      "bytes": 21023,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "j/al-juz-al-hadi-wa-al-ishrun-08493.txt"
+     "path": "j/al-juz-al-hadi-wa-al-ishrun-08493.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "al Juzʼ al rābiʻ",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1674",
      "source": "",
      "quality": null,
@@ -3496,11 +3533,12 @@
      "bytes": 29570,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "j/al-juz-al-rabi-08516.txt"
+     "path": "j/al-juz-al-rabi-08516.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "al Juzʼ al rābiʻ wa al ʻishrūn",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1675",
      "source": "",
      "quality": null,
@@ -3508,11 +3546,12 @@
      "bytes": 23849,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "j/al-juz-al-rabi-wa-al-ishrun-08515.txt"
+     "path": "j/al-juz-al-rabi-wa-al-ishrun-08515.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "al Juzʼ al sādis",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1674",
      "source": "",
      "quality": null,
@@ -3520,11 +3559,12 @@
      "bytes": 19197,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "j/al-juz-al-sadis-08518.txt"
+     "path": "j/al-juz-al-sadis-08518.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "al Juzʼ al sādis ʻashar",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1674",
      "source": "",
      "quality": null,
@@ -3532,11 +3572,12 @@
      "bytes": 24276,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "j/al-juz-al-sadis-ashar-08517.txt"
+     "path": "j/al-juz-al-sadis-ashar-08517.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "al Juzʼ al thāmin wa al ʻishrūn",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1674",
      "source": "",
      "quality": null,
@@ -3544,11 +3585,12 @@
      "bytes": 21639,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "j/al-juz-al-thamin-wa-al-ishrun-08519.txt"
+     "path": "j/al-juz-al-thamin-wa-al-ishrun-08519.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[al Juzʼ al thānī wa al ʻishrūn]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1674",
      "source": "",
      "quality": null,
@@ -3556,11 +3598,12 @@
      "bytes": 22410,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "j/al-juz-al-thani-wa-al-ishrun-08494.txt"
+     "path": "j/al-juz-al-thani-wa-al-ishrun-08494.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "الجواهر الحسان في تفسير القرآن",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -3568,7 +3611,8 @@
      "bytes": 2043966,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "j/al-jwahr-alhsan-fy-tfsyr-alqran-38246.txt"
+     "path": "j/al-jwahr-alhsan-fy-tfsyr-alqran-38246.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "الجواهر الحسان في تفسير القرآن تفسير الثعالبي = الجواهر الحسان في تفسير القرآن",
@@ -4076,7 +4120,7 @@
     },
     {
      "title": "الجزء الثالث من تفسير القرآن لابن فورك",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -4084,7 +4128,8 @@
      "bytes": 556631,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "j/al-jz-althalth-mn-tfsyr-alqran-labn-fwrk-34531.txt"
+     "path": "j/al-jz-althalth-mn-tfsyr-alqran-labn-fwrk-34531.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "الجزء الثانى الثالث من حاشية الشيخ احمد الصاوى جلالين",
@@ -4251,7 +4296,7 @@
     },
     {
      "title": "الخلاصة السلسة لأصول قالون وورش عن نافع المدني",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -4259,7 +4304,8 @@
      "bytes": 110867,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "k/al-khlasa-alslsa-laswl-qalwn-wwrsh-an-nafa-almdny-37039.txt"
+     "path": "k/al-khlasa-alslsa-laswl-qalwn-wwrsh-an-nafa-almdny-37039.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "الكشاف الكشاف عن حقائق التنزيل وعيون الأقاويل في وجوه التأويل",
@@ -4323,7 +4369,7 @@
     },
     {
      "title": "Kitāb Qiṣṣat Sayyidinā Yūsuf. كتاب قصة سيدنا يوسف",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1700",
      "source": "",
      "quality": null,
@@ -4331,7 +4377,8 @@
      "bytes": 240589,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "k/kitab-qissat-sayyidina-yusuf-ktab-qsa-sydna-ywsf-08477.txt"
+     "path": "k/kitab-qissat-sayyidina-yusuf-ktab-qsa-sydna-ywsf-08477.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Kitāb Shāfī al 'alīl fī Sharḥ al Khams mi'a min al Tanzīl",
@@ -4395,7 +4442,7 @@
     },
     {
      "title": "كتاب الغريبين للإمام الهروي (1-10) - طبعة جائرة دبي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -4403,7 +4450,8 @@
      "bytes": 1104264,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "k/ktab-alghrybyn-llimam-alhrwy-1-10-tbaa-jara-dby-37081.txt"
+     "path": "k/ktab-alghrybyn-llimam-alhrwy-1-10-tbaa-jara-dby-37081.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب الهداية للرد على كتاب إِظهار الحق وكتاب السيف الحميدي الصقيل – الشيخ ميخائيل عبد السيد",
@@ -4551,7 +4599,7 @@
     },
     {
      "title": "كتاب المختصر في حساب الجبر والمقابلة",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -4559,11 +4607,12 @@
      "bytes": 448,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "k/ktab-almkhtsr-fy-hsab-aljbr-walmqabla-01711.txt"
+     "path": "k/ktab-almkhtsr-fy-hsab-aljbr-walmqabla-01711.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب الرد على خلق القرآن",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -4571,7 +4620,8 @@
      "bytes": 53655,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "k/ktab-alrd-ala-khlq-alqran-01710.txt"
+     "path": "k/ktab-alrd-ala-khlq-alqran-01710.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب الرد على من زعم أن القرآن قد ذهب بعضه",
@@ -4611,7 +4661,7 @@
     },
     {
      "title": "كتاب الصيام حِكَم وأحكام د. عبد الله الشيخ",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1442",
      "source": "https://archive.org/details/20210429_20210429_0414",
      "quality": 0.22,
@@ -4619,7 +4669,8 @@
      "bytes": 283939,
      "section": "علوم القرآن",
      "collection": "library-part1",
-     "path": "k/ktab-alsyam-hkm-wahkam-d-abd-allh-alshykh-21528.txt"
+     "path": "k/ktab-alsyam-hkm-wahkam-d-abd-allh-alshykh-21528.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب التبيان لبعض المباحث المتعلقة بالقرآن على طريق الاتقان",
@@ -4719,7 +4770,7 @@
     },
     {
      "title": "كتاب في الأصول الهندسية",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -4727,7 +4778,8 @@
      "bytes": 135289,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "k/ktab-fy-alaswl-alhndsya-01712.txt"
+     "path": "k/ktab-fy-alaswl-alhndsya-01712.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتاب حجج القرآن حجج القرآن",
@@ -4815,7 +4867,7 @@
     },
     {
      "title": "كتاب تفسير السعدي طبعة ابن الجوزي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -4823,7 +4875,8 @@
      "bytes": 6905086,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "k/ktab-tfsyr-alsady-tbaa-abn-aljwzy-37009.txt"
+     "path": "k/ktab-tfsyr-alsady-tbaa-abn-aljwzy-37009.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "كتب ابن قتيبة - طبعات نادرة و قديمة و ملونة",
@@ -4882,7 +4935,7 @@
     },
     {
      "title": "للشتيخ الإماملطان الكاتاء",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -4890,7 +4943,8 @@
      "bytes": 1377656,
      "section": "علوم القرآن",
      "collection": "الدفعة العربية الإضافية",
-     "path": "l/llshtykh-alimamltan-alkata-32784.txt"
+     "path": "l/llshtykh-alimamltan-alkata-32784.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "لمحات الأنوار وري الظمآن لمعرفة ما ورد في ثواب قارئ القرآن كتاب لمحات الأنوار ونفحات الأزهار وري الظمآن",
@@ -4918,7 +4972,7 @@
     },
     {
      "title": "لطائف الإشارات = تفسير القشيري (ط. هيئة الكتاب)",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -4926,7 +4980,8 @@
      "bytes": 1347104,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "l/ltaf-alisharat-tfsyr-alqshyry-t-hya-alktab-38247.txt"
+     "path": "l/ltaf-alisharat-tfsyr-alqshyry-t-hya-alktab-38247.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -4949,7 +5004,7 @@
     },
     {
      "title": "المناظرة في القرآن",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -4957,7 +5012,8 @@
      "bytes": 54108,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "m/al-mnazra-fy-alqran-01692.txt"
+     "path": "m/al-mnazra-fy-alqran-01692.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "المنهج الحديث فى التفسير والحديث",
@@ -4973,7 +5029,7 @@
     },
     {
      "title": "المنتقى من كتب الدراسات القرآنية عبدالرحمن الشهري",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -4981,7 +5037,8 @@
      "bytes": 42255,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/al-mntqa-mn-ktb-aldrasat-alqranya-abdalrhmn-alshhry-34492.txt"
+     "path": "m/al-mntqa-mn-ktb-aldrasat-alqranya-abdalrhmn-alshhry-34492.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "المقالة الأولى",
@@ -4997,7 +5054,7 @@
     },
     {
      "title": "المقدمة",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -5005,11 +5062,12 @@
      "bytes": 1054813,
      "section": "علوم القرآن",
      "collection": "الدفعة العربية الإضافية",
-     "path": "m/al-mqdma-32781.txt"
+     "path": "m/al-mqdma-32781.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "المرأة في القرآن الكريم - عباس العقاد",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -5017,7 +5075,8 @@
      "bytes": 122719,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "m/al-mraa-fy-alqran-alkrym-abas-alaqad-01690.txt"
+     "path": "m/al-mraa-fy-alqran-alkrym-abas-alaqad-01690.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "المصباح المنير",
@@ -5045,7 +5104,7 @@
     },
     {
      "title": "المزهر",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -5053,7 +5112,8 @@
      "bytes": 2094600,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "m/al-mzhr-01691.txt"
+     "path": "m/al-mzhr-01691.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "معاني القرآن الكريم معاني القرآن",
@@ -5069,7 +5129,7 @@
     },
     {
      "title": "معاني وغريب القرآن",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "تفسير المشكل لمكى القيسي",
      "quality": null,
@@ -5077,7 +5137,8 @@
      "bytes": 1646861,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "m/maany-wghryb-alqran-01717.txt"
+     "path": "m/maany-wghryb-alqran-01717.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Majmaʻ biḥār al anwār fī gharāʼib al tanzīl wa laṭāʼif al akhbār",
@@ -5117,7 +5178,7 @@
     },
     {
      "title": "مباحث الصدق",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -5125,7 +5186,8 @@
      "bytes": 146798,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/mbahth-alsdq-36970.txt"
+     "path": "m/mbahth-alsdq-36970.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "مباحث التفسير لابن المظفر (وهو استدركات وتعليقات على تفسير الكشف والبيان للثعلبي)",
@@ -5321,7 +5383,7 @@
     },
     {
      "title": "مجلة معهد الإمام الشاطبي للدراسات القرآنية 2",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -5329,11 +5391,12 @@
      "bytes": 955731,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/mjla-mahd-alimam-alshatby-lldrasat-alqranya-2-38063.txt"
+     "path": "m/mjla-mahd-alimam-alshatby-lldrasat-alqranya-2-38063.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "مجلة معهد الإمام الشاطبي للدراسات القرآنية",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -5341,7 +5404,8 @@
      "bytes": 948101,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/mjla-mahd-alimam-alshatby-lldrasat-alqranya-38064.txt"
+     "path": "m/mjla-mahd-alimam-alshatby-lldrasat-alqranya-38064.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "مجموع تفسير سماحة الشيخ عبد العزيز بن باز",
@@ -5369,7 +5433,7 @@
     },
     {
      "title": "مختصر تفسير ابن كثير",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -5377,7 +5441,8 @@
      "bytes": 66160,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/mkhtsr-tfsyr-abn-kthyr-35446.txt"
+     "path": "m/mkhtsr-tfsyr-abn-kthyr-35446.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "مختصر تفسير المعوذتين مختصر تفسير المعوذتين",
@@ -5393,7 +5458,7 @@
     },
     {
      "title": "مختصر تفسير الطبري - محمد علي الصابوني & صالح أحمد رضا",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -5401,7 +5466,8 @@
      "bytes": 1860031,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/mkhtsr-tfsyr-altbry-mhmd-aly-alsabwny-salh-ahmd-rda-35447.txt"
+     "path": "m/mkhtsr-tfsyr-altbry-mhmd-aly-alsabwny-salh-ahmd-rda-35447.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "مختصر تفسير سورة الأنفال",
@@ -5429,7 +5495,7 @@
     },
     {
      "title": "مخطوطة الجمل معجم وتفسير لغوي لكلمات القران",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -5437,7 +5503,8 @@
      "bytes": 499920,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/mkhtwta-aljml-majm-wtfsyr-lghwy-lklmat-alqran-34461.txt"
+     "path": "m/mkhtwta-aljml-majm-wtfsyr-lghwy-lklmat-alqran-34461.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "مكتبة الجيلاني",
@@ -5597,7 +5664,7 @@
     },
     {
      "title": "مصحف الشمرلي وبهامشه الميسر في غريب القرآن الكريم 1.1",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1444",
      "source": "https://archive.org/details/1.1_20230620",
      "quality": 0.12,
@@ -5605,11 +5672,12 @@
      "bytes": 1208063,
      "section": "علوم القرآن",
      "collection": "library-part1",
-     "path": "m/mshf-alshmrly-wbhamshh-almysr-fy-ghryb-alqran-alkrym-1-1-21607.txt"
+     "path": "m/mshf-alshmrly-wbhamshh-almysr-fy-ghryb-alqran-alkrym-1-1-21607.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "مصحف مجزأ بالخط الكبير لضعاف النظر وكبار السن",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -5617,7 +5685,8 @@
      "bytes": 6907,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/mshf-mjza-balkht-alkbyr-ldaaf-alnzr-wkbar-alsn-34459.txt"
+     "path": "m/mshf-mjza-balkht-alkbyr-ldaaf-alnzr-wkbar-alsn-34459.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "مسئلة خلق القرآن",
@@ -5645,7 +5714,7 @@
     },
     {
      "title": "متن إيساغوجي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -5653,11 +5722,12 @@
      "bytes": 25606,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "m/mtn-iysaghwjy-01715.txt"
+     "path": "m/mtn-iysaghwjy-01715.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "متن تحفة الفتيان بنظم رسم المصحف العثماني للشيخ محمد بن محمد المامي اليعقوبي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -5665,11 +5735,12 @@
      "bytes": 8566,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "m/mtn-thfa-alftyan-bnzm-rsm-almshf-alathmany-llshykh-mhmd-bn-m-01716.txt"
+     "path": "m/mtn-thfa-alftyan-bnzm-rsm-almshf-alathmany-llshykh-mhmd-bn-m-01716.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "متشابه القرآن للقاضي عبد الجبار",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -5677,7 +5748,8 @@
      "bytes": 124738,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "m/mtshabh-alqran-llqady-abd-aljbar-35430.txt"
+     "path": "m/mtshabh-alqran-llqady-abd-aljbar-35430.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "ميكيافيلي وتفسيره لحركة التاريخ من المنظور الإنساني في فن السيطرة السياسية",
@@ -5796,7 +5868,7 @@
     },
     {
      "title": "النخبة العزية في تهذيب الأصول الهندسية",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -5804,7 +5876,8 @@
      "bytes": 29605,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "n/al-nkhba-alazya-fy-thdhyb-alaswl-alhndsya-01693.txt"
+     "path": "n/al-nkhba-alazya-fy-thdhyb-alaswl-alhndsya-01693.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "النكت الدالة على البيان في أنواع العلوم والأحكام",
@@ -5923,7 +5996,7 @@
    "files": [
     {
      "title": "[On charms and talismans]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1813",
      "source": "",
      "quality": null,
@@ -5931,7 +6004,8 @@
      "bytes": 95520,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "o/on-charms-and-talismans-08489.txt"
+     "path": "o/on-charms-and-talismans-08489.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -5961,7 +6035,7 @@
    "files": [
     {
      "title": "القرآن الكريم (البزي)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -5969,11 +6043,12 @@
      "bytes": 28181,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "q/al-qran-alkrym-albzy-01678.txt"
+     "path": "q/al-qran-alkrym-albzy-01678.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القرآن الكريم (الدوري)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -5981,11 +6056,12 @@
      "bytes": 28424,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "q/al-qran-alkrym-aldwry-01679.txt"
+     "path": "q/al-qran-alkrym-aldwry-01679.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القرآن الكريم (السوسي)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -5993,11 +6069,12 @@
      "bytes": 28424,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "q/al-qran-alkrym-alswsy-01680.txt"
+     "path": "q/al-qran-alkrym-alswsy-01680.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القرآن الكريم (بالرسم الإملائي)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6005,11 +6082,12 @@
      "bytes": 3466846,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "q/al-qran-alkrym-balrsm-alimlay-01681.txt"
+     "path": "q/al-qran-alkrym-balrsm-alimlay-01681.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القرآن الكريم (حفص)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6017,11 +6095,12 @@
      "bytes": 26932,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "q/al-qran-alkrym-hfs-01683.txt"
+     "path": "q/al-qran-alkrym-hfs-01683.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القرآن الكريم (حفص، المدينة النبوية)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6029,11 +6108,12 @@
      "bytes": 26936,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "q/al-qran-alkrym-hfs-almdyna-alnbwya-01684.txt"
+     "path": "q/al-qran-alkrym-hfs-almdyna-alnbwya-01684.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القرآن الكريم (حفص، المدينة النبوية، ديجيتال خط)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6041,11 +6121,12 @@
      "bytes": 27055,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "q/al-qran-alkrym-hfs-almdyna-alnbwya-dyjytal-kht-01685.txt"
+     "path": "q/al-qran-alkrym-hfs-almdyna-alnbwya-dyjytal-kht-01685.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القرآن الكريم (قالون)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6053,11 +6134,12 @@
      "bytes": 28151,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "q/al-qran-alkrym-qalwn-01687.txt"
+     "path": "q/al-qran-alkrym-qalwn-01687.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القرآن الكريم (قنبل)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6065,11 +6147,12 @@
      "bytes": 27949,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "q/al-qran-alkrym-qnbl-01688.txt"
+     "path": "q/al-qran-alkrym-qnbl-01688.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القرآن الكريم (شعبة)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6077,11 +6160,12 @@
      "bytes": 27976,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "q/al-qran-alkrym-shaba-01686.txt"
+     "path": "q/al-qran-alkrym-shaba-01686.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القرآن الكريم (توضيح)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6089,11 +6173,12 @@
      "bytes": 2072,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "q/al-qran-alkrym-twdyh-01682.txt"
+     "path": "q/al-qran-alkrym-twdyh-01682.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القرآن الكريم (ورش)",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6101,7 +6186,8 @@
      "bytes": 27687,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "q/al-qran-alkrym-wrsh-01689.txt"
+     "path": "q/al-qran-alkrym-wrsh-01689.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القران باره عم معه قرأة سبعة",
@@ -6237,7 +6323,7 @@
     },
     {
      "title": "[al Qurʼān]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1850",
      "source": "",
      "quality": null,
@@ -6245,11 +6331,12 @@
      "bytes": 356701,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "q/al-qur-an-08502.txt"
+     "path": "q/al-qur-an-08502.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[al Qurʼān]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1818",
      "source": "",
      "quality": null,
@@ -6257,11 +6344,12 @@
      "bytes": 235228,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "q/al-qur-an-08503.txt"
+     "path": "q/al-qur-an-08503.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[al Qurʼān]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1600",
      "source": "",
      "quality": null,
@@ -6269,11 +6357,12 @@
      "bytes": 288221,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "q/al-qur-an-08504.txt"
+     "path": "q/al-qur-an-08504.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[al Qurʼān]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1700",
      "source": "",
      "quality": null,
@@ -6281,11 +6370,12 @@
      "bytes": 336107,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "q/al-qur-an-08505.txt"
+     "path": "q/al-qur-an-08505.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[al Qurʼān]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1700",
      "source": "",
      "quality": null,
@@ -6293,11 +6383,12 @@
      "bytes": 582075,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "q/al-qur-an-08506.txt"
+     "path": "q/al-qur-an-08506.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[al Qurʼān]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1809",
      "source": "",
      "quality": null,
@@ -6305,11 +6396,12 @@
      "bytes": 311554,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "q/al-qur-an-08507.txt"
+     "path": "q/al-qur-an-08507.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[al Qurʼān]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1882",
      "source": "",
      "quality": null,
@@ -6317,11 +6409,12 @@
      "bytes": 34794,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "q/al-qur-an-08508.txt"
+     "path": "q/al-qur-an-08508.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[al Qurʼān]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1849",
      "source": "",
      "quality": null,
@@ -6329,11 +6422,12 @@
      "bytes": 362680,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "q/al-qur-an-08509.txt"
+     "path": "q/al-qur-an-08509.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[al Qurʼān]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1812",
      "source": "",
      "quality": null,
@@ -6341,11 +6435,12 @@
      "bytes": 377043,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "q/al-qur-an-08510.txt"
+     "path": "q/al-qur-an-08510.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[al Qurʼān]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1700",
      "source": "",
      "quality": null,
@@ -6353,11 +6448,12 @@
      "bytes": 365063,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "q/al-qur-an-08511.txt"
+     "path": "q/al-qur-an-08511.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "al Qurʼān",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1817",
      "source": "",
      "quality": null,
@@ -6365,7 +6461,8 @@
      "bytes": 212026,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "q/al-qur-an-08521.txt"
+     "path": "q/al-qur-an-08521.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "al Qurʼān",
@@ -6381,7 +6478,7 @@
     },
     {
      "title": "al Qurʼān",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1779",
      "source": "",
      "quality": null,
@@ -6389,7 +6486,8 @@
      "bytes": 450949,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "q/al-qur-an-08523.txt"
+     "path": "q/al-qur-an-08523.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "القول بالإحسان العميم في انتفاع الميت بالقرآن العظيم القول بالإحسان العميم في انتفاع الميت بالقرآن العظيم",
@@ -6441,7 +6539,7 @@
     },
     {
      "title": "قصص القرآن",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -6449,11 +6547,12 @@
      "bytes": 16337,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "q/qss-alqran-36761.txt"
+     "path": "q/qss-alqran-36761.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "قصص القرآن المصورة",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -6461,7 +6560,8 @@
      "bytes": 5046,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "q/qss-alqran-almswra-35372.txt"
+     "path": "q/qss-alqran-almswra-35372.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "قتلى القرآن قتلى القرآن قتلى القرآن للثعلبي",
@@ -6544,7 +6644,7 @@
     },
     {
      "title": "Rashid Rida, Tarjamat Al Quran - رشيد رضا، ترجمة القرآن",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1926",
      "source": "https://archive.org/details/RashidRidaTarjamatAlQuran",
      "quality": 0.13,
@@ -6552,7 +6652,8 @@
      "bytes": 138730,
      "section": "علوم القرآن",
      "collection": "library-part1",
-     "path": "r/rashid-rida-tarjamat-al-quran-rshyd-rda-trjma-alqran-21600.txt"
+     "path": "r/rashid-rida-tarjamat-al-quran-rshyd-rda-trjma-alqran-21600.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "رغبة التيسير في شرح منظومة التفسير",
@@ -6568,7 +6669,7 @@
     },
     {
      "title": "رقائق الحقائق في حساب الدرج والدقائق",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6576,7 +6677,8 @@
      "bytes": 133892,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "r/rqaq-alhqaq-fy-hsab-aldrj-waldqaq-01703.txt"
+     "path": "r/rqaq-alhqaq-fy-hsab-aldrj-waldqaq-01703.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "رسالة فى حكم ترجمة القران الكريم وقراء بغير اللغة العربية",
@@ -6604,7 +6706,7 @@
     },
     {
      "title": "روح المعانی تفسیر عربی ( 15 جلد )",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -6612,7 +6714,8 @@
      "bytes": 3294614,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "r/rwh-almaan-tfs-r-arb-15-jld-35655.txt"
+     "path": "r/rwh-almaan-tfs-r-arb-15-jld-35655.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -6634,8 +6737,8 @@
      "path": "s/al-shwahd-ala-zyn-alghryb-21625.txt"
     },
     {
-     "title": "ےک سے م 72",
-     "author": "",
+     "title": "مقتطف عربي غير مصنّف رقم 2186",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6643,7 +6746,8 @@
      "bytes": 2770297,
      "section": "علوم القرآن",
      "collection": "الدفعة العربية الإضافية",
-     "path": "s/s-m-72-32783.txt"
+     "path": "s/s-m-72-32783.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "صفوة الآثار والمفاهي (9 مجلدات)",
@@ -6671,7 +6775,7 @@
     },
     {
      "title": "Sharah Saheeh Muslim- Imam Nawawi",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1929",
      "source": "https://archive.org/details/sharahsaheehmuslimimamnawawi",
      "quality": 0.19,
@@ -6679,7 +6783,8 @@
      "bytes": 11465287,
      "section": "علوم القرآن",
      "collection": "library-part1",
-     "path": "s/sharah-saheeh-muslim-imam-nawawi-21621.txt"
+     "path": "s/sharah-saheeh-muslim-imam-nawawi-21621.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "Sharḥ al Risālah al Shamsīyah",
@@ -6803,7 +6908,7 @@
     },
     {
      "title": "صور الكواكب الثمانية والأربعين",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6811,7 +6916,8 @@
      "bytes": 100909,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "s/swr-alkwakb-althmanya-walarbayn-01706.txt"
+     "path": "s/swr-alkwakb-althmanya-walarbayn-01706.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "سورة آل عمران",
@@ -6827,7 +6933,7 @@
     },
     {
      "title": "سورة الحفد",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -6835,7 +6941,8 @@
      "bytes": 419,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "s/swra-alhfd-01705.txt"
+     "path": "s/swra-alhfd-01705.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -6930,7 +7037,7 @@
     },
     {
      "title": "التفسير اللغوي للقران الكريم - مساعد الطيار",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -6938,7 +7045,8 @@
      "bytes": 1415605,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/al-tfsyr-allghwy-llqran-alkrym-msaad-altyar-34403.txt"
+     "path": "t/al-tfsyr-allghwy-llqran-alkrym-msaad-altyar-34403.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "التفسير الصافي",
@@ -6966,7 +7074,7 @@
     },
     {
      "title": "التفسير و المفسرون 02",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -6974,11 +7082,12 @@
      "bytes": 1026215,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/al-tfsyr-w-almfsrwn-02-35573.txt"
+     "path": "t/al-tfsyr-w-almfsrwn-02-35573.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "التفسير والمفسرون 01",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -6986,11 +7095,12 @@
      "bytes": 1134955,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/al-tfsyr-walmfsrwn-01-34657.txt"
+     "path": "t/al-tfsyr-walmfsrwn-01-34657.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "التفسير والمفسرون الذهبي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -6998,7 +7108,8 @@
      "bytes": 1043275,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/al-tfsyr-walmfsrwn-aldhhby-35574.txt"
+     "path": "t/al-tfsyr-walmfsrwn-aldhhby-35574.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "التكرار في القرآن",
@@ -7158,7 +7269,7 @@
     },
     {
      "title": "تاريخ القراء العشرة ورواتهم",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7166,11 +7277,12 @@
      "bytes": 16155,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tarykh-alqra-alashra-wrwathm-34398.txt"
+     "path": "t/tarykh-alqra-alashra-wrwathm-34398.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تأويل السورة المباركة الفاتحة الإمام القونوي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1893",
      "source": "https://archive.org/details/20260418_20260418_1946",
      "quality": 0.15,
@@ -7178,7 +7290,8 @@
      "bytes": 831026,
      "section": "علوم القرآن",
      "collection": "library-part1",
-     "path": "t/tawyl-alswra-almbarka-alfatha-alimam-alqwnwy-21626.txt"
+     "path": "t/tawyl-alswra-almbarka-alfatha-alimam-alqwnwy-21626.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تأويل ما نزل من القرآن الكريم في النبي وآله (ص)",
@@ -7230,7 +7343,7 @@
     },
     {
      "title": "تفسیر جلالین",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7238,7 +7351,8 @@
      "bytes": 6304198,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfs-r-jlal-n-37010.txt"
+     "path": "t/tfs-r-jlal-n-37010.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير عبد الله بن عباس، المسمى، تنوير المقباس م ن عباس",
@@ -7278,7 +7392,7 @@
     },
     {
      "title": "تفسير ابن عطية المحرر الوجيز في تفسير الكتاب العزيز_تفسير مجزئ",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7286,7 +7400,8 @@
      "bytes": 1607937,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-abn-atya-almhrr-alwjyz-fy-tfsyr-alktab-alazyz-tfsyr-mj-34533.txt"
+     "path": "t/tfsyr-abn-atya-almhrr-alwjyz-fy-tfsyr-alktab-alazyz-tfsyr-mj-34533.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير ابن فورك - من أول سورة نوح - إلى آخر سورة الناس تفسير ابن فورك من أول سورة المؤمنون - آخر سورة السجدة",
@@ -7302,7 +7417,7 @@
     },
     {
      "title": "تفسير ابن كثير",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7310,7 +7425,8 @@
      "bytes": 2631401,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-abn-kthyr-39599.txt"
+     "path": "t/tfsyr-abn-kthyr-39599.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير ابن كثير - ت. رشيد رضا - طبعات نادرة و قديمة و ملونة",
@@ -7326,7 +7442,7 @@
     },
     {
      "title": "تفسير ابن كثير _تفسير القرآن العظيم",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7334,7 +7450,8 @@
      "bytes": 2236758,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-abn-kthyr-tfsyr-alqran-alazym-34529.txt"
+     "path": "t/tfsyr-abn-kthyr-tfsyr-alqran-alazym-34529.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير ابن زمنين",
@@ -7470,7 +7587,7 @@
     },
     {
      "title": "تفسير البحر المحيط أبي حيان الغرناطي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -7478,7 +7595,8 @@
      "bytes": 19455203,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part1",
-     "path": "t/tfsyr-albhr-almhyt-aby-hyan-alghrnaty-01698.txt"
+     "path": "t/tfsyr-albhr-almhyt-aby-hyan-alghrnaty-01698.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير البيضاوي المسمى أنوار التنزيل وأسرار التأويل",
@@ -7494,7 +7612,7 @@
     },
     {
      "title": "تفسير الفواتح الالهية والمفاتح الغيبية للإمام النخجواني",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1907",
      "source": "https://archive.org/details/baha-2026-11",
      "quality": 0.11,
@@ -7502,7 +7620,8 @@
      "bytes": 5766185,
      "section": "علوم القرآن",
      "collection": "library-part1",
-     "path": "t/tfsyr-alfwath-alalhya-walmfath-alghybya-llimam-alnkhjwany-21628.txt"
+     "path": "t/tfsyr-alfwath-alalhya-walmfath-alghybya-llimam-alnkhjwany-21628.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير الحبري",
@@ -7554,7 +7673,7 @@
     },
     {
      "title": "تفسير الخطيب المكي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7562,11 +7681,12 @@
      "bytes": 308483,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-alkhtyb-almky-39600.txt"
+     "path": "t/tfsyr-alkhtyb-almky-39600.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير الكشاف مع الانتصاف فيما تضمنه الكشاف من الاعتزال",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7574,11 +7694,12 @@
      "bytes": 2109561,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-alkshaf-ma-alantsaf-fyma-tdmnh-alkshaf-mn-alaatzal-39601.txt"
+     "path": "t/tfsyr-alkshaf-ma-alantsaf-fyma-tdmnh-alkshaf-mn-alaatzal-39601.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير الكشاف مع حاشية السيد الشريف الجرجاني",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7586,11 +7707,12 @@
      "bytes": 2870760,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-alkshaf-ma-hashya-alsyd-alshryf-aljrjany-39603.txt"
+     "path": "t/tfsyr-alkshaf-ma-hashya-alsyd-alshryf-aljrjany-39603.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير الكشاف مع حاشية السيد الشريف الجرجاني في ثلاثة أجزاء",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7598,11 +7720,12 @@
      "bytes": 2895226,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-alkshaf-ma-hashya-alsyd-alshryf-aljrjany-fy-thlatha-aj-39602.txt"
+     "path": "t/tfsyr-alkshaf-ma-hashya-alsyd-alshryf-aljrjany-fy-thlatha-aj-39602.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير المنار",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7610,7 +7733,8 @@
      "bytes": 1543779,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-almnar-34528.txt"
+     "path": "t/tfsyr-almnar-34528.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير الميزان",
@@ -7650,7 +7774,7 @@
     },
     {
      "title": "تفسير القاسمي - 9 أجزاء",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7658,7 +7782,8 @@
      "bytes": 1717951,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-alqasmy-9-ajza-34530.txt"
+     "path": "t/tfsyr-alqasmy-9-ajza-34530.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير القرآن الجليل، المسمى، لباب التأويل فى معانى التنزيل",
@@ -7710,7 +7835,7 @@
     },
     {
      "title": "تفسير القران الكريم 01",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7718,11 +7843,12 @@
      "bytes": 1062741,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-alqran-alkrym-01-34532.txt"
+     "path": "t/tfsyr-alqran-alkrym-01-34532.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير القران الكريم 02",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7730,11 +7856,12 @@
      "bytes": 1058574,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-alqran-alkrym-02-35634.txt"
+     "path": "t/tfsyr-alqran-alkrym-02-35634.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير القران الكريم 03",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7742,11 +7869,12 @@
      "bytes": 1009003,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-alqran-alkrym-03-37011.txt"
+     "path": "t/tfsyr-alqran-alkrym-03-37011.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير القران الكريم 04",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7754,11 +7882,12 @@
      "bytes": 1049329,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-alqran-alkrym-04-38299.txt"
+     "path": "t/tfsyr-alqran-alkrym-04-38299.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير القران الكريم 05",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7766,11 +7895,12 @@
      "bytes": 1102275,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-alqran-alkrym-05-39604.txt"
+     "path": "t/tfsyr-alqran-alkrym-05-39604.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير القران الكريم 06",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7778,7 +7908,8 @@
      "bytes": 954092,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-alqran-alkrym-06-39605.txt"
+     "path": "t/tfsyr-alqran-alkrym-06-39605.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير السعدي",
@@ -7878,7 +8009,7 @@
     },
     {
      "title": "تفسير الثعلبي",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -7886,7 +8017,8 @@
      "bytes": 695659,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-althalby-38298.txt"
+     "path": "t/tfsyr-althalby-38298.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير الواحدي",
@@ -8010,7 +8142,7 @@
     },
     {
      "title": "تفسير مقاتل بن سليمان",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -8018,7 +8150,8 @@
      "bytes": 1265633,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tfsyr-mqatl-bn-slyman-36951.txt"
+     "path": "t/tfsyr-mqatl-bn-slyman-36951.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تفسير نور الثقلين",
@@ -8130,7 +8263,7 @@
     },
     {
      "title": "تغريف بالكتاب ومؤلفه",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -8138,11 +8271,12 @@
      "bytes": 1102108,
      "section": "علوم القرآن",
      "collection": "الدفعة العربية الإضافية",
-     "path": "t/tghryf-balktab-wmlfh-32786.txt"
+     "path": "t/tghryf-balktab-wmlfh-32786.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تهذيب تفسير الجلالين",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -8150,11 +8284,12 @@
      "bytes": 46978,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/thdhyb-tfsyr-aljlalyn-35637.txt"
+     "path": "t/thdhyb-tfsyr-aljlalyn-35637.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "[The Koran]",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "1914",
      "source": "",
      "quality": null,
@@ -8162,7 +8297,8 @@
      "bytes": 738585,
      "section": "علوم القرآن",
      "collection": "archive-ar-pd-part1",
-     "path": "t/the-koran-08492.txt"
+     "path": "t/the-koran-08492.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تحفة الأطفال",
@@ -8250,7 +8386,7 @@
     },
     {
      "title": "تنوير العقول والأذهان في تفسير مفصل القرآن",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -8258,7 +8394,8 @@
      "bytes": 1496411,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "t/tnwyr-alaqwl-waladhhan-fy-tfsyr-mfsl-alqran-34404.txt"
+     "path": "t/tnwyr-alaqwl-waladhhan-fy-tfsyr-mfsl-alqran-34404.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "تنزيه القرآن عن المطاعن",
@@ -8334,7 +8471,7 @@
     },
     {
      "title": "ترجمة المؤّلف . آثاره وتالقة",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -8342,7 +8479,8 @@
      "bytes": 942962,
      "section": "علوم القرآن",
      "collection": "الدفعة العربية الإضافية",
-     "path": "t/trjma-almlf-atharh-wtalqa-34103.txt"
+     "path": "t/trjma-almlf-atharh-wtalqa-34103.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     },
     {
      "title": "ترجيح اساليب القرآن على اساليب اليونان",
@@ -8394,7 +8532,7 @@
     },
     {
      "title": "تيسير الكريم الرحمن في تفسير كلام المنان تفسير السعدي",
-     "author": "",
+     "author": "بوابة القراءة والمعرفة",
      "year": "",
      "source": "",
      "quality": null,
@@ -8402,7 +8540,8 @@
      "bytes": 9473,
      "section": "علوم القرآن",
      "collection": "wikisource-ar-part2",
-     "path": "t/tysyr-alkrym-alrhmn-fy-tfsyr-klam-almnan-tfsyr-alsady-03456.txt"
+     "path": "t/tysyr-alkrym-alrhmn-fy-tfsyr-klam-almnan-tfsyr-alsady-03456.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
@@ -8511,7 +8650,7 @@
    "files": [
     {
      "title": "يس_ روزبهان البفلى_مختصر_إشارات03",
-     "author": null,
+     "author": "بوابة القراءة والمعرفة",
      "year": null,
      "source": null,
      "quality": null,
@@ -8519,7 +8658,8 @@
      "bytes": 12411,
      "section": "quran",
      "collection": "الدفعة العربية الإضافية p3-p7 (نص OCR خام بدون بيانات وصفية)",
-     "path": "y/ys-rwzbhan-albfla-mkhtsr-isharat03-37050.txt"
+     "path": "y/ys-rwzbhan-albfla-mkhtsr-isharat03-37050.txt",
+     "publisher": "بوابة القراءة والمعرفة"
     }
    ]
   },
