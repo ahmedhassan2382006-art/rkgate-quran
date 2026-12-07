@@ -1,0 +1,802 @@
+القرآن الكريم (السوسي)
+
+ضبط هذا المصحف على رواية السوسي لقراءة أبي عمرو بن العلاء، وهو مأخوذ كاملًا عن مصحف المدينة النبوية الصادر سنة 1437هـ.
+
+الترتيب
+السورة
+آياتها
+النزول
+
+سورة الفاتحة
+مكية
+
+سورة البقرة
+مدنية
+
+سورة آل عمران
+مدنية
+
+سورة النساء
+مدنية
+
+سورة المائدة
+مدنية
+
+سورة الأنعام
+مكية
+
+سورة الأعراف
+مكية
+
+سورة الأنفال
+مدنية
+
+سورة التوبة
+مدنية
+
+سورة يونس
+مكية
+
+سورة هود
+مكية
+
+سورة يوسف
+مكية
+
+سورة الرعد
+مدنية
+
+سورة إبراهيم
+مكية
+
+سورة الحجر
+مكية
+
+سورة النحل
+مكية
+
+سورة الإسراء
+مكية
+
+سورة الكهف
+مكية
+
+سورة مريم
+مكية
+
+سورة طه
+مكية
+
+سورة الأنبياء
+مكية
+
+سورة الحج
+مدنية
+
+سورة المؤمنون
+مكية
+
+سورة النور
+مدنية
+
+سورة الفرقان
+مكية
+
+سورة الشعراء
+مكية
+
+سورة النمل
+مكية
+
+سورة القصص
+مكية
+
+سورة العنكبوت
+مكية
+
+سورة الروم
+مكية
+
+سورة لقمان
+مكية
+
+سورة السجدة
+مكية
+
+سورة الأحزاب
+مدنية
+
+سورة سبأ
+مكية
+
+سورة فاطر
+مكية
+
+سورة يس
+مكية
+
+سورة الصافات
+مكية
+
+سورة ص
+مكية
+
+سورة الزمر
+مكية
+
+سورة غافر
+مكية
+
+سورة فصلت
+مكية
+
+سورة الشورى
+مكية
+
+سورة الزخرف
+مكية
+
+سورة الدخان
+مكية
+
+سورة الجاثية
+مكية
+
+سورة الأحقاف
+مكية
+
+سورة محمد
+مدنية
+
+سورة الفتح
+مدنية
+
+سورة الحجرات
+مدنية
+
+سورة ق
+مكية
+
+سورة الذاريات
+مكية
+
+سورة الطور
+مكية
+
+سورة النجم
+مكية
+
+سورة القمر
+مكية
+
+سورة الرحمن
+مدنية
+
+سورة الواقعة
+مكية
+
+سورة الحديد
+مدنية
+
+سورة المجادلة
+مدنية
+
+سورة الحشر
+مدنية
+
+سورة الممتحنة
+مدنية
+
+سورة الصف
+مدنية
+
+سورة الجمعة
+مدنية
+
+سورة المنافقون
+مدنية
+
+سورة التغابن
+مدنية
+
+سورة الطلاق
+مدنية
+
+سورة التحريم
+مدنية
+
+سورة الملك
+مكية
+
+سورة القلم
+مكية
+
+سورة الحاقة
+مكية
+
+سورة المعارج
+مكية
+
+سورة نوح
+مكية
+
+سورة الجن
+مكية
+
+سورة المزمل
+مكية
+
+سورة المدثر
+مكية
+
+سورة القيامة
+مكية
+
+سورة الإنسان
+مدنية
+
+سورة المرسلات
+مكية
+
+سورة النبأ
+مكية
+
+سورة النازعات
+مكية
+
+سورة عبس
+مكية
+
+سورة التكوير
+مكية
+
+سورة الانفطار
+مكية
+
+سورة المطففين
+مكية
+
+سورة الانشقاق
+مكية
+
+سورة البروج
+مكية
+
+سورة الطارق
+مكية
+
+سورة الأعلى
+مكية
+
+سورة الغاشية
+مكية
+
+سورة الفجر
+مكية
+
+سورة البلد
+مكية
+
+سورة الشمس
+مكية
+
+سورة الليل
+مكية
+
+سورة الضحى
+مكية
+
+سورة الشرح
+مكية
+
+سورة التين
+مكية
+
+سورة العلق
+مكية
+
+سورة القدر
+مكية
+
+سورة البينة
+مدنية
+
+سورة الزلزلة
+مدنية
+
+سورة العاديات
+مكية
+
+سورة القارعة
+مكية
+
+سورة التكاثر
+مكية
+
+سورة العصر
+مكية
+
+سورة الهمزة
+مكية
+
+سورة الفيل
+مكية
+
+سورة قريش
+مكية
+
+سورة الماعون
+مكية
+
+سورة الكوثر
+مكية
+
+سورة الكافرون
+مكية
+
+سورة النصر
+مدنية
+
+سورة المسد
+مكية
+
+سورة الإخلاص
+مكية
+
+سورة الفلق
+مكية
+
+سورة الناس
+مكية
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header آل عمران السوسي
+ws_soura آل عمران
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header إبراهيم السوسي
+ws_soura إبراهيم
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الأحزاب السوسي
+ws_soura الأحزاب
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الأحقاف السوسي
+ws_soura الأحقاف
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الأعراف السوسي
+ws_soura الأعراف
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الأعلى السوسي
+ws_soura الأعلى
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الأنبياء السوسي
+ws_soura الأنبياء
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الأنعام السوسي
+ws_soura الأنعام
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الأنفال السوسي
+ws_soura الأنفال
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الإخلاص السوسي
+ws_soura الإخلاص
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الإسراء السوسي
+ws_soura الإسراء
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الإنسان السوسي
+ws_soura الإنسان
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الانشقاق السوسي
+ws_soura الانشقاق
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الانفطار السوسي
+ws_soura الانفطار
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header البروج السوسي
+ws_soura البروج
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header البقرة السوسي
+ws_soura البقرة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header البلد السوسي
+ws_soura البلد
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header البينة السوسي
+ws_soura البينة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header التحريم السوسي
+ws_soura التحريم
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header التغابن السوسي
+ws_soura التغابن
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header التكاثر السوسي
+ws_soura التكاثر
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header التكوير السوسي
+ws_soura التكوير
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header التوبة السوسي
+ws_soura التوبة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header التين السوسي
+ws_soura التين
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الجاثية السوسي
+ws_soura الجاثية
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الجمعة السوسي
+ws_soura الجمعة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الجن السوسي
+ws_soura الجن
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الحاقة السوسي
+ws_soura الحاقة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الحج السوسي
+ws_soura الحج
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الحجر السوسي
+ws_soura الحجر
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الحجرات السوسي
+ws_soura الحجرات
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الحديد السوسي
+ws_soura الحديد
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الحشر السوسي
+ws_soura الحشر
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الدخان السوسي
+ws_soura الدخان
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الذاريات السوسي
+ws_soura الذاريات
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الرحمن السوسي
+ws_soura الرحمن
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الرعد السوسي
+ws_soura الرعد
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الروم السوسي
+ws_soura الروم
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الزخرف السوسي
+ws_soura الزخرف
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الزلزلة السوسي
+ws_soura الزلزلة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الزمر السوسي
+ws_soura الزمر
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header السجدة السوسي
+ws_soura السجدة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الشرح السوسي
+ws_soura الشرح
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الشعراء السوسي
+ws_soura الشعراء
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الشمس السوسي
+ws_soura الشمس
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الشورى السوسي
+ws_soura الشورى
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الصافات السوسي
+ws_soura الصافات
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الصف السوسي
+ws_soura الصف
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الضحى السوسي
+ws_soura الضحى
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الطارق السوسي
+ws_soura الطارق
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الطلاق السوسي
+ws_soura الطلاق
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الطور السوسي
+ws_soura الطور
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header العاديات السوسي
+ws_soura العاديات
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header العصر السوسي
+ws_soura العصر
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header العلق السوسي
+ws_soura العلق
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header العنكبوت السوسي
+ws_soura العنكبوت
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الغاشية السوسي
+ws_soura الغاشية
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الفاتحة السوسي
+ws_soura الفاتحة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الفتح السوسي
+ws_soura الفتح
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الفجر السوسي
+ws_soura الفجر
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الفرقان السوسي
+ws_soura الفرقان
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الفلق السوسي
+ws_soura الفلق
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الفيل السوسي
+ws_soura الفيل
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header القارعة السوسي
+ws_soura القارعة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header القدر السوسي
+ws_soura القدر
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header القصص السوسي
+ws_soura القصص
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header القلم السوسي
+ws_soura القلم
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header القمر السوسي
+ws_soura القمر
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header القيامة السوسي
+ws_soura القيامة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الكافرون السوسي
+ws_soura الكافرون
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الكهف السوسي
+ws_soura الكهف
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الكوثر السوسي
+ws_soura الكوثر
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الليل السوسي
+ws_soura الليل
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header المؤمنون السوسي
+ws_soura المؤمنون
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header المائدة السوسي
+ws_soura المائدة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الماعون السوسي
+ws_soura الماعون
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header المجادلة السوسي
+ws_soura المجادلة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header المدثر السوسي
+ws_soura المدثر
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header المرسلات السوسي
+ws_soura المرسلات
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header المزمل السوسي
+ws_soura المزمل
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header المسد السوسي
+ws_soura المسد
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header المطففين السوسي
+ws_soura المطففين
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header المعارج السوسي
+ws_soura المعارج
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الملك السوسي
+ws_soura الملك
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الممتحنة السوسي
+ws_soura الممتحنة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header المنافقون السوسي
+ws_soura المنافقون
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header النازعات السوسي
+ws_soura النازعات
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الناس السوسي
+ws_soura الناس
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header النبأ السوسي
+ws_soura النبأ
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header النجم السوسي
+ws_soura النجم
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header النحل السوسي
+ws_soura النحل
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header النساء السوسي
+ws_soura النساء
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header النصر السوسي
+ws_soura النصر
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header النمل السوسي
+ws_soura النمل
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header النور السوسي
+ws_soura النور
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الهمزة السوسي
+ws_soura الهمزة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header الواقعة السوسي
+ws_soura الواقعة
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header سبأ السوسي
+ws_soura سبأ
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header ص السوسي
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header طه السوسي
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header عبس السوسي
+ws_soura عبس
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header غافر السوسي
+ws_soura غافر
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header فاطر السوسي
+ws_soura فاطر
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header فصلت السوسي
+ws_soura فصلت
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header ق السوسي
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header قريش السوسي
+ws_soura قريش
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header لقمان السوسي
+ws_soura لقمان
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header محمد السوسي
+ws_soura محمد
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header مريم السوسي
+ws_soura مريم
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header نوح السوسي
+ws_soura نوح
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header هود السوسي
+ws_soura هود
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header يس السوسي
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header يوسف السوسي
+ws_soura يوسف
+
+<templatestyles src="قرآن/styles.css" /><templatestyles src="رقم آية/styles.css" /><templatestyles src="قرآن/soura-styles.css" />
+ws_soura_header يونس السوسي
+ws_soura يونس
